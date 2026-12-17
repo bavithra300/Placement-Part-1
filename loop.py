@@ -114,7 +114,27 @@ def q5 ():
         print("palindrome")
     else:
         print("not palindrome")
-# q5 ()
+# q4 () second row and last cloumn 
+def q4 ():
+    r=int(input())
+    c=int(input())
+    tree=int(input())
+    # list=[]
+    # temp=2
+    # for i in range (c+1):
+    #     list.append(temp)
+    #     temp+=r
+        
+    if ((c-1)*r <tree <=(c)*r):
+        print("It is a mango tree")
+    # elif tree in list :
+    elif tree % r==2:
+   
+        print("It is a mango tree")
+    else:
+        print("It is not a mango tree")
+q4()
+
 
 
         
