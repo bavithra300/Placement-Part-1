@@ -39,12 +39,12 @@ def q2():
 
 def q3():
   total=int(input())
-  team=int(input())
-  team_size=total//team
-  left_out=total%team
+  team_count=int(input())
+  team_size=total//team_count
+  left_out=total%team_count
   print(f"team_size {team_size}")
   print(f"left_out {left_out}")
-#q3()
+# q3()
     
 
 
